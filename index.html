@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mohamed Ibrahim Taj Elsir | محمد ابراهيم تاج السر</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style id="css">
+:root{--bg:#081a17;--board:#0d2622;--surface:#10302b;--ink:#e4f2ec;--muted:#8fb0a6;--trace:#3ddc97;--copper:#e0a84a;--line:#1d4a41;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{background:var(--bg);scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+html[lang="en"] .ar,html[lang="ar"] .en{display:none!important}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:radial-gradient(circle at 1px 1px,#143a33 1px,transparent 1.5px) 0 0/26px 26px,var(--bg);color:var(--ink);font-family:"IBM Plex Sans","IBM Plex Sans Arabic",Tahoma,Arial,sans-serif;line-height:1.75;font-size:18px}
+h1,h2,h3{line-height:1.2;margin:0;font-weight:700}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+nav{display:flex;gap:22px;justify-content:flex-end;align-items:center;padding:20px 0;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--muted);font-weight:500}
+nav a:hover{color:var(--trace)}
+#lang{font:inherit;font-weight:700;cursor:pointer;background:transparent;color:var(--copper);border:2px solid var(--copper);border-radius:4px;padding:2px 16px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:30px 0 70px}
+.hero h1{font-size:clamp(36px,6.4vw,64px);letter-spacing:-.01em}
+.role{color:var(--trace);font-weight:700;font-size:24px;margin:10px 0 16px}
+.hero p{margin:0 0 24px;max-width:50ch;color:var(--muted)}
+.btn{display:inline-block;padding:11px 26px;border-radius:4px;background:var(--trace);color:#052019;text-decoration:none;font-weight:700;margin-inline-end:10px;margin-bottom:10px}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.btn.alt:hover{border-color:var(--trace)}
+.circuit{width:100%;height:auto;overflow:visible}
+.circuit .t{fill:none;stroke:var(--line);stroke-width:3;stroke-linejoin:round}
+.circuit .pulse{fill:none;stroke:var(--trace);stroke-width:3;stroke-linejoin:round;stroke-dasharray:36 520;animation:flow 4.5s linear infinite}
+.circuit .pad{fill:var(--bg);stroke:var(--copper);stroke-width:3}
+.circuit .chip{fill:var(--board);stroke:var(--trace);stroke-width:3}
+.circuit text{fill:var(--trace);font:700 26px "IBM Plex Sans",sans-serif;text-anchor:middle}
+@keyframes flow{from{stroke-dashoffset:556}to{stroke-dashoffset:0}}
+[dir="rtl"] .circuit{transform:scaleX(-1)}
+[dir="rtl"] .circuit text{display:none}
+section{padding:54px 0;border-top:2px solid var(--line)}
+section>.wrap>h2{font-size:32px;margin-bottom:26px;display:flex;align-items:center;gap:14px}
+section>.wrap>h2::before{content:"";width:14px;height:14px;border-radius:50%;border:3px solid var(--copper);flex:none}
+.about{max-width:62ch;margin:0;color:var(--muted)}
+.timeline{list-style:none;margin:0;padding:0;border-inline-start:3px solid var(--trace)}
+.timeline li{padding:0 24px 28px;position:relative}
+.timeline li::before{content:"";position:absolute;inset-inline-start:-10px;top:8px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid var(--copper)}
+.year{color:var(--copper);font-weight:700}
+.timeline h3{font-size:21px}
+.timeline p{margin:4px 0 0;color:var(--muted)}
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.cert{background:var(--board);border:2px solid var(--line);border-radius:6px;overflow:hidden;position:relative}
+.cert:hover{border-color:var(--trace)}
+.cert .thumb{aspect-ratio:4/3;background:repeating-linear-gradient(0deg,transparent 0 17px,var(--line) 17px 18px),repeating-linear-gradient(90deg,transparent 0 17px,var(--line) 17px 18px);display:grid;place-items:center;color:var(--muted);font-size:15px}
+.cert .body{padding:14px 16px;border-top:2px solid var(--line)}
+.cert h3{font-size:19px}
+.cert p{margin:2px 0 0;color:var(--muted);font-size:16px}
+.social{display:flex;flex-wrap:wrap;gap:14px}
+.social a{padding:10px 22px;border:2px solid var(--line);border-radius:4px;text-decoration:none;font-weight:700;background:var(--board);border-inline-start:6px solid var(--copper)}
+.social a:hover{border-color:var(--trace);border-inline-start-color:var(--trace);color:var(--trace)}
+footer{padding:36px 0;color:var(--muted);text-align:center;border-top:2px solid var(--line)}
+@media (max-width:760px){.hero{grid-template-columns:1fr}.circuit{max-width:360px;margin:0 auto}nav{justify-content:center}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.circuit .pulse{animation:none;stroke-dasharray:none}}
+
+.edit-only{display:none}
+body.editing .edit-only{display:inline-block}
+body.editing [data-k]{outline:1px dashed var(--copper);outline-offset:3px;min-width:2ch;cursor:text}
+body.editing [data-k]:empty::before{content:"…";color:var(--muted)}
+.del{font:inherit;font-size:14px;line-height:1.4;background:transparent;color:var(--ink);border:1px solid var(--copper);border-radius:4px;cursor:pointer;padding:0 10px;margin-inline-start:8px}
+.add{font:inherit;margin-top:14px;background:transparent;color:var(--trace);border:2px dashed var(--trace);border-radius:4px;padding:6px 18px;cursor:pointer}
+.lk{display:inline-flex;align-items:center;gap:6px}
+.cert .thumb{overflow:hidden}
+.cert .thumb img{width:100%;height:100%;object-fit:cover}
+#bar{position:fixed;inset-inline:0;bottom:0;z-index:20;display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--board);border-top:2px solid var(--copper)}
+#bar[hidden]{display:none}
+#bar button{font:inherit;font-weight:700;cursor:pointer;border-radius:4px;padding:6px 20px;border:2px solid var(--copper);background:transparent;color:var(--copper)}
+body.editing #edit{background:var(--copper);color:#052019}
+#save{background:var(--trace)!important;border-color:var(--trace)!important;color:#052019!important}
+#msg{color:var(--muted);font-size:15px}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<template id="tpl"><div class="wrap">
+<nav aria-label="Main">
+<a href="#about"><span class="en">About</span><span class="ar">نبذة</span></a><a href="#achievements"><span class="en">Achievements</span><span class="ar">إنجازاتي</span></a><a href="#certificates"><span class="en">Certificates</span><span class="ar">شهاداتي</span></a><a href="#contact"><span class="en">Contact</span><span class="ar">تواصل معي</span></a>
+<button id="lang" type="button"><span class="en">العربية</span><span class="ar">English</span></button>
+</nav>
+<header class="hero">
+<div>
+<h1><span class="en" data-k="name.en"></span><span class="ar" data-k="name.ar"></span></h1>
+<div class="role"><span class="en" data-k="role.en"></span><span class="ar" data-k="role.ar"></span></div>
+<p><span class="en" data-k="intro.en"></span><span class="ar" data-k="intro.ar"></span></p>
+<a class="btn" href="#contact"><span class="en">Contact me</span><span class="ar">تواصل معي</span></a><a class="btn alt" href="#certificates"><span class="en">View certificates</span><span class="ar">شاهد شهاداتي</span></a>
+</div>
+<svg class="circuit" viewBox="0 0 400 320" aria-hidden="true">
+<g class="t">
+<path d="M0 60H60V120H120"/><path d="M0 110H40V150H120"/><path d="M0 190H120"/><path d="M0 240H40V210H120"/><path d="M0 290H70V240H120"/>
+<path d="M400 60H340V120H280"/><path d="M400 110H360V150H280"/><path d="M400 190H280"/><path d="M400 240H360V210H280"/><path d="M400 290H330V240H280"/>
+<path d="M204 0V22"/><path d="M204 290V320"/>
+</g>
+<path class="pulse" d="M0 60H60V120H120"/>
+<path class="pulse" style="animation-delay:-1.8s" d="M400 290H330V240H280"/>
+<rect x="120" y="30" width="160" height="260" rx="10" fill="#0a7f86" stroke="#3ddc97" stroke-width="3"/>
+<rect x="138" y="18" width="48" height="56" rx="3" fill="#b9c4c8" stroke="#6d7b80" stroke-width="2"/>
+<rect x="148" y="30" width="28" height="32" fill="#8a979c"/>
+<rect x="222" y="18" width="46" height="42" rx="3" fill="#1b2326" stroke="#6d7b80" stroke-width="2"/>
+<circle cx="204" cy="92" r="8" fill="#d9483b" stroke="#f1d6d2" stroke-width="2"/>
+<rect x="124" y="108" width="14" height="156" rx="2" fill="#10181b"/>
+<rect x="262" y="108" width="14" height="156" rx="2" fill="#10181b"/>
+<path d="M131 114V258M269 114V258" stroke="#e0a84a" stroke-width="6" stroke-dasharray="6 8" fill="none"/>
+<text x="200" y="158" style="font-size:24px;fill:#e4f2ec">MO_IB</text>
+<rect x="165" y="190" width="70" height="38" rx="3" fill="#161d20"/>
+<path d="M170 186V190M180 186V190M190 186V190M200 186V190M210 186V190M220 186V190M230 186V190M170 228V232M180 228V232M190 228V232M200 228V232M210 228V232M220 228V232M230 228V232" stroke="#b9c4c8" stroke-width="3" fill="none"/>
+<rect x="166" y="262" width="12" height="7" fill="#3ddc97"/><rect x="188" y="262" width="12" height="7" fill="#e0a84a"/><rect x="210" y="262" width="12" height="7" fill="#e0a84a"/>
+<g class="pad"><circle cx="0" cy="60" r="7"/><circle cx="0" cy="110" r="7"/><circle cx="0" cy="190" r="7"/><circle cx="0" cy="240" r="7"/><circle cx="0" cy="290" r="7"/><circle cx="400" cy="60" r="7"/><circle cx="400" cy="110" r="7"/><circle cx="400" cy="190" r="7"/><circle cx="400" cy="240" r="7"/><circle cx="400" cy="290" r="7"/><circle cx="204" cy="0" r="7"/><circle cx="204" cy="320" r="7"/></g>
+</svg>
+</header>
+</div>
+<section id="about"><div class="wrap"><h2><span class="en">About me</span><span class="ar">نبذة عني</span></h2><p class="about"><span class="en" data-k="about.en"></span><span class="ar" data-k="about.ar"></span></p></div></section>
+<section id="achievements"><div class="wrap"><h2><span class="en">Achievements</span><span class="ar">إنجازاتي</span></h2><ul class="timeline" id="ach"></ul><button type="button" class="add edit-only" data-add="ach">+ <span class="en">Add achievement</span><span class="ar">إضافة إنجاز</span></button></div></section>
+<section id="certificates"><div class="wrap"><h2><span class="en">Certificates</span><span class="ar">شهاداتي</span></h2><div class="certs" id="certs"></div><button type="button" class="add edit-only" data-add="certs">+ <span class="en">Add certificate</span><span class="ar">إضافة شهادة</span></button></div></section>
+<section id="contact"><div class="wrap"><h2><span class="en">Get in touch</span><span class="ar">تواصل معي</span></h2><div class="social" id="links"></div><button type="button" class="add edit-only" data-add="links">+ <span class="en">Add link</span><span class="ar">إضافة رابط</span></button></div></section>
+<footer><div class="wrap">© 2026 <span class="en" data-k="name.en"></span><span class="ar" data-k="name.ar"></span></div></footer>
+<div id="bar" hidden><button id="edit" type="button"><span class="en">Edit page</span><span class="ar">تعديل الصفحة</span></button><button id="save" class="edit-only" type="button"><span class="en">Save</span><span class="ar">حفظ</span></button><span id="msg"></span></div></template>
+<script id="data" type="application/json">{"name": {"en": "Mohamed Ibrahim Taj Elsir Mohamed", "ar": "محمد ابراهيم تاج السر محمد"}, "role": {"en": "Electronics Engineer", "ar": "مهندس إلكترونيات"}, "intro": {"en": "Graduate of Sudan International University (Bachelor’s degree). Welcome to my personal site, where you can find my achievements, certificates and ways to reach me.", "ar": "خريج جامعة السودان العالمية (بكالريوس). مرحباً بك في موقعي الشخصي، حيث تجد إنجازاتي وشهاداتي وطرق التواصل معي."}, "about": {"en": "I am Mohamed Ibrahim Taj Elsir Mohamed, an electronics engineer. I graduated from Sudan International University with a Bachelor’s degree.", "ar": "أنا محمد ابراهيم تاج السر محمد، مهندس إلكترونيات، تخرجت من جامعة السودان العالمية بدرجة البكالريوس."}, "ach": [{"y": "2026", "t": {"en": "Achievement title", "ar": "عنوان الإنجاز"}, "d": {"en": "A short description of what you achieved and its impact.", "ar": "وصف قصير للإنجاز وأثره."}}, {"y": "2024", "t": {"en": "Another achievement", "ar": "إنجاز آخر"}, "d": {"en": "A short description of the achievement.", "ar": "وصف قصير للإنجاز."}}, {"y": "2022", "t": {"en": "A third achievement", "ar": "إنجاز ثالث"}, "d": {"en": "A short description of the achievement.", "ar": "وصف قصير للإنجاز."}}], "certs": [{"n": {"en": "Certificate name", "ar": "اسم الشهادة"}, "i": {"en": "Issuer · Year", "ar": "الجهة المانحة · السنة"}, "img": ""}, {"n": {"en": "Certificate name", "ar": "اسم الشهادة"}, "i": {"en": "Issuer · Year", "ar": "الجهة المانحة · السنة"}, "img": ""}, {"n": {"en": "Certificate name", "ar": "اسم الشهادة"}, "i": {"en": "Issuer · Year", "ar": "الجهة المانحة · السنة"}, "img": ""}], "links": [{"l": {"en": "WhatsApp", "ar": "واتساب"}, "u": "#"}, {"l": {"en": "Facebook", "ar": "فيسبوك"}, "u": "#"}, {"l": {"en": "Instagram", "ar": "إنستغرام"}, "u": "#"}, {"l": {"en": "LinkedIn", "ar": "لينكدإن"}, "u": "#"}, {"l": {"en": "Email", "ar": "البريد الإلكتروني"}, "u": "#"}]}</script>
+<script id="app">(function(){
+var S=JSON.parse(document.getElementById('data').textContent);
+var CSS=document.getElementById('css').textContent,APP=document.getElementById('app').textContent;
+var root=document.getElementById('root'),tpl=document.getElementById('tpl'),de=document.documentElement;
+var editing=false,art=null,assets=null;
+function $(id){return document.getElementById(id)}
+function get(p){return p.split('.').reduce(function(o,k){return o==null?o:o[k]},S)}
+function set(p,v){var a=p.split('.'),o=S;for(var i=0;i<a.length-1;i++)o=o[a[i]];o[a[a.length-1]]=v}
+function T(k,c){return '<span'+(c?' class="'+c+'"':'')+' data-k="'+k+'"></span>'}
+function B(k){return T(k+'.en','en')+T(k+'.ar','ar')}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function safe(u){return /^(https?:\/\/|mailto:|tel:)/i.test(u)?u:'#'}
+function norm(u){u=u.trim();if(u&&!/^[a-z]+:/i.test(u)){u=u.indexOf('@')>0?'mailto:'+u:'https://'+u}return u}
+function say(t){var m=$('msg');if(m)m.textContent=t}
+function fill(){root.querySelectorAll('[data-k]').forEach(function(e){if(e!==document.activeElement)e.textContent=get(e.dataset.k)||''})}
+function apply(){root.querySelectorAll('[data-k]').forEach(function(e){if(!editing){e.removeAttribute('contenteditable');return}e.contentEditable='plaintext-only';if(e.contentEditable!=='plaintext-only')e.contentEditable='true'})}
+function lists(){
+var h='';
+S.ach.forEach(function(x,i){var k='ach.'+i;h+='<li>'+T(k+'.y','year')+'<h3>'+B(k+'.t')+'</h3><p>'+B(k+'.d')+'</p><button type="button" class="del edit-only" data-del="'+k+'">×</button></li>'});
+$('ach').innerHTML=h;h='';
+S.certs.forEach(function(c,i){var k='certs.'+i;h+='<article class="cert"><div class="thumb">'+(/^\/_blob\/[\w-]+$/.test(c.img||'')?'<img alt="" src="'+c.img+'">':'<span class="en">Certificate image</span><span class="ar">صورة الشهادة</span>')+'</div><div class="body"><h3>'+B(k+'.n')+'</h3><p>'+B(k+'.i')+'</p><button type="button" class="del edit-only" data-img="'+i+'">Image</button><button type="button" class="del edit-only" data-del="'+k+'">×</button></div></article>'});
+$('certs').innerHTML=h;h='';
+S.links.forEach(function(l,i){var k='links.'+i;h+='<span class="lk"><a target="_blank" rel="noopener" href="'+esc(safe(l.u))+'">'+B(k+'.l')+'</a><span class="edit-only"><button type="button" class="del" data-url="'+i+'">URL</button><button type="button" class="del" data-del="'+k+'">×</button></span></span>'});
+$('links').innerHTML=h;
+fill();apply()}
+function add(w){
+if(w==='ach')S.ach.push({y:'2026',t:{en:'New achievement',ar:'إنجاز جديد'},d:{en:'Description',ar:'الوصف'}});
+if(w==='certs')S.certs.push({n:{en:'Certificate name',ar:'اسم الشهادة'},i:{en:'Issuer · Year',ar:'الجهة المانحة · السنة'},img:''});
+if(w==='links')S.links.push({l:{en:'Link',ar:'رابط'},u:'#'});
+lists()}
+function up(i){
+if(!assets){say('Image upload is not available');return}
+var f=document.createElement('input');f.type='file';f.accept='image/*';
+f.onchange=function(){var file=f.files[0];if(!file)return;say('Uploading…');assets.upload(file).then(function(r){S.certs[i].img=r.url;lists();say('')}).catch(function(){say('Upload failed')})};
+f.click()}
+function buildDoc(){
+var links=Array.prototype.map.call(document.head.querySelectorAll('link'),function(l){return l.outerHTML}).join('');
+return '<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>'+document.title+'</title>'+links+'<style id="css">'+CSS+'</style></head><body><div id="root"></div><template id="tpl">'+tpl.innerHTML+'</template><script id="data" type="application/json">'+JSON.stringify(S).replace(/</g,'\\u003c')+'<\/script><script id="app">'+APP+'<\/script></body></html>'}
+function save(){
+if(!art){say('Saving is not available here');return}
+say('Saving…');
+art.publish(buildDoc()).catch(function(e){say('Could not save: '+((e&&e.code)||'error'))})}
+function setLang(l){de.lang=l;de.dir=l==='ar'?'rtl':'ltr';try{localStorage.setItem('lang',l)}catch(e){}}
+root.innerHTML=tpl.innerHTML;lists();
+var sl=null;try{sl=localStorage.getItem('lang')}catch(e){}
+if(sl==='ar')setLang('ar');
+root.addEventListener('click',function(e){
+var t=e.target.closest('button,a');if(!t)return;
+if(t.id==='lang'){setLang(de.lang==='en'?'ar':'en');return}
+if(t.tagName==='A'){if(editing&&t.closest('#links'))e.preventDefault();return}
+if(t.dataset.del){var a=t.dataset.del.split('.');S[a[0]].splice(+a[1],1);lists();return}
+if(t.dataset.add){add(t.dataset.add);return}
+if(t.dataset.url!=null){var i=+t.dataset.url,u=prompt('Link (https://… or email)',S.links[i].u);if(u!==null){S.links[i].u=norm(u)||'#';lists()}return}
+if(t.dataset.img!=null){up(+t.dataset.img);return}
+if(t.id==='edit'){editing=!editing;document.body.classList.toggle('editing',editing);apply();say('');return}
+if(t.id==='save'){save()}
+});
+root.addEventListener('input',function(e){
+var k=e.target.dataset&&e.target.dataset.k;if(!k)return;
+set(k,e.target.textContent);
+root.querySelectorAll('[data-k="'+k+'"]').forEach(function(x){if(x!==e.target)x.textContent=e.target.textContent})});
+if(window.claude&&claude.use){
+claude.use('user').then(function(u){return u&&u.isOwner()}).then(function(o){if(o){$('bar').hidden=false;document.body.style.paddingBottom='72px'}}).catch(function(){});
+claude.use('artifact').then(function(a){art=a}).catch(function(){});
+claude.use('assets').then(function(a){assets=a}).catch(function(){});
+}
+})();</script>
+</body>
+</html>
